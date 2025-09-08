@@ -305,6 +305,6 @@ If you have any questions or need help, please:
 
 ---
 
-**Made with ❤️ by [Your Name]**
+**Made with ❤️ by Anirban**
 
 *This project showcases expertise in real-time systems, full-stack development, and modern web technologies. It highlights problem-solving in scalability, user experience, and security — skills directly applicable to enterprise-level applications.*
